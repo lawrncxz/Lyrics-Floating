@@ -3,7 +3,7 @@ import pygame
 import time
 
 pygame.mixer.init()
-pygame.mixer.music.load("sound.mp3")
+pygame.mixer.music.load("bagyo.mp3")
 
 LYRICS = [
     (0, "Ako ang bagyooooo"),
