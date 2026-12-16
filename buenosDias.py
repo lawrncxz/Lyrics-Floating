@@ -4,7 +4,7 @@ import tkinter as tk
 import pygame
 
 
-AUDIO_FILE = "sound.wav"     
+AUDIO_FILE = "buenos.wav"     
 LYRIC_OFFSET = 0.0           
 SUNG_FRACTION = 0.85        
 RISE_HOLD = 0.5              
