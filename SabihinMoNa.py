@@ -106,7 +106,7 @@ class LyricFloatApp:
         self.root.attributes("-topmost", True)
         tk.Label(
             self.root,
-            text="Pindutin ang ENTER\npara magsimula ang kanta\n(Esc para lumabas)",
+            text="Tap the ENTER\nto release song\n(Sabihin Mo na ft.Yeng Constantino)",
             font=("Helvetica", 14),
             justify="center",
         ).pack(expand=True, fill="both", padx=10, pady=10)
