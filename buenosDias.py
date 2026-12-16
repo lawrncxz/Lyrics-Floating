@@ -11,7 +11,7 @@ RISE_HOLD = 0.5
 RISE_SPEED = 125
 BOTTOM_SPAWN_OFFSET = 0
 GAP = 40
-FLIP_MS = 150                
+FLIP_MS = 300                
 
 BOX_W, BOX_H = 350, 300
 FONT = ("Helvetica", 25, "bold")
